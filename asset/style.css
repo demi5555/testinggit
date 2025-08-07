@@ -1,0 +1,109 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding:0;
+
+}
+.logo img{
+    width: 5%;
+    margin: 20px;
+    height: 30px;
+    object-fit: cover;
+   
+}
+
+.tittle h1 {
+    text-align: center;
+    margin-top: -20px;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+.h1, .h2, .h3, .h4 {
+    text-align: center;
+    background-color: teal;
+    color: white;
+    margin: 20px 0;
+}
+.p1 {
+    text-decoration: underline;
+    text-indent: 100px;
+    
+    
+}
+
+.box1 img {
+    width: 24%;
+    height: 200px;
+    margin-right: 1%;
+    float: left;
+}
+.box2 img {
+    width: 24%;
+    height: 200px;
+    margin-right: 1%;
+    float: left;
+}
+.box3 img {
+    width: 24%;
+    height: 200px;
+    margin-right: 1%;
+    float: left;
+}
+.box4 img {
+    width: 24%;
+    height: 200px;
+    margin-right: 1%;
+    float: left;
+}
+.clear {
+    clear:both;
+}
+.box5 img {
+    width: 24%;
+    height: 200px;
+    
+
+}
+.box6 img {
+    width: 24%;
+    height: 200px;
+    margin-right: 1%;
+
+}
+.box7 img {
+    width: 24%;
+    height: 200px;
+    margin-right: 1%;
+    
+
+}
+.box8 img {
+    width: 24%;
+    height: 200px;
+    margin-right: 1%;
+    padding: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    
+
+}
+.float {
+    float: left;
+    margin-right: 20px;
+    
+}
+.box5, .box6, .box7, .box8 {
+    margin: 100px auto; 
+}
+.footer h3{
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+
+
+
+
+/*object-fit:cover;*/
